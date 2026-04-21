@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaMed — Clínica do Futuro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">Nova<span>Med</span></a>
+    <ul class="nav-links">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#equipa">Equipa</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#marcar" class="btn-nav">Marcar Consulta</a>
+    <button class="burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="grid-lines"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="pulse-dot"></span>
+      Clínica Certificada · Moçambique
+    </div>
+    <h1 class="hero-title">
+      Medicina de<br>
+      <span class="gradient-text">Vanguarda</span><br>
+      para Si
+    </h1>
+    <p class="hero-desc">Tecnologia de ponta aliada ao cuidado humano. Diagnósticos precisos, tratamentos inovadores e uma experiência clínica que redefine o futuro da saúde em Moçambique.</p>
+    <div class="hero-cta">
+      <a href="#marcar" class="btn-primary">Marcar Consulta</a>
+      <a href="#sobre" class="btn-ghost">Conhecer a Clínica</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <strong>12+</strong>
+        <span>Anos de Experiência</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>98%</strong>
+        <span>Satisfação</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>40k+</strong>
+        <span>Pacientes</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=600&q=80" alt="Médica moderna" class="hero-img">
+      <div class="hero-card card-float1">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div>
+          <strong>Monitorização</strong>
+          <span>Em tempo real</span>
+        </div>
+      </div>
+      <div class="hero-card card-float2">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <div>
+          <strong>Consulta em 24h</strong>
+          <span>Resposta rápida</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIBBON -->
+<div class="ribbon">
+  <div class="ribbon-inner">
+    <span>Cardiologia</span><span class="dot">◆</span>
+    <span>Neurologia</span><span class="dot">◆</span>
+    <span>Oncologia</span><span class="dot">◆</span>
+    <span>Dermatologia</span><span class="dot">◆</span>
+    <span>Pediatria</span><span class="dot">◆</span>
+    <span>Ginecologia</span><span class="dot">◆</span>
+    <span>Ortopedia</span><span class="dot">◆</span>
+    <span>Diagnóstico por Imagem</span><span class="dot">◆</span>
+    <span>Cardiologia</span><span class="dot">◆</span>
+    <span>Neurologia</span><span class="dot">◆</span>
+    <span>Oncologia</span><span class="dot">◆</span>
+    <span>Dermatologia</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Especialidades</div>
+      <h2>Cuidados para cada <span class="gradient-text">necessidade</span></h2>
+      <p>Oferecemos um espectro completo de serviços médicos com tecnologia de última geração.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-index="0">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Cardiologia</h3>
+        <p>Avaliação e tratamento de doenças cardiovasculares com equipamentos de ecocardiografia 4D.</p>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+      <div class="service-card" data-index="1">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
+        </div>
+        <h3>Neurologia</h3>
+        <p>Diagnóstico avançado de patologias neurológicas com ressonância magnética de alta resolução.</p>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+      <div class="service-card featured" data-index="2">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Medicina Preventiva</h3>
+        <p>Programas personalizados de check-up completo e rastreio precoce de doenças crónicas.</p>
+        <div class="featured-badge">Popular</div>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+      <div class="service-card" data-index="3">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Diagnóstico Digital</h3>
+        <p>Análises laboratoriais, radiologia e diagnóstico por imagem com resultados online em 2h.</p>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+      <div class="service-card" data-index="4">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Pediatria</h3>
+        <p>Acompanhamento especializado do crescimento e desenvolvimento infantil, da infância à adolescência.</p>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+      <div class="service-card" data-index="5">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Oncologia</h3>
+        <p>Tratamento oncológico multidisciplinar com as terapias mais avançadas disponíveis.</p>
+        <a href="#" class="service-link">Saber mais →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section about-section" id="sobre">
+  <div class="container about-grid">
+    <div class="about-images">
+      <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&q=80" alt="Tecnologia médica" class="about-img about-img-main">
+      <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f3?w=300&q=80" alt="Laboratório" class="about-img about-img-small">
+      <div class="about-badge-floating">
+        <div class="badge-inner">
+          <strong>ISO 9001</strong>
+          <span>Certificada</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-content">
+      <div class="section-tag">Sobre a NovaMed</div>
+      <h2>Onde a ciência <span class="gradient-text">encontra</span> a humanidade</h2>
+      <p class="about-lead">Fundada em 2012, a NovaMed nasceu com uma missão clara: trazer medicina de referência mundial a Moçambique, sem abrir mão do calor humano no atendimento.</p>
+      <p>Investimos continuamente em tecnologia, formação e infraestrutura para garantir que cada paciente receba o melhor diagnóstico e o tratamento mais adequado à sua condição.</p>
+      <div class="about-features">
+        <div class="feature-item">
+          <div class="feature-check">✓</div>
+          <span>Equipamentos de última geração</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-check">✓</div>
+          <span>Equipa médica altamente especializada</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-check">✓</div>
+          <span>Resultados digitais e telemedicina</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-check">✓</div>
+          <span>Atendimento 24 horas por dia</span>
+        </div>
+      </div>
+      <a href="#contacto" class="btn-primary">Fale Connosco</a>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section class="numbers-section">
+  <div class="container">
+    <div class="numbers-grid">
+      <div class="number-item">
+        <strong class="counter" data-target="40000">0</strong>
+        <span>Pacientes Atendidos</span>
+      </div>
+      <div class="number-item">
+        <strong class="counter" data-target="35">0</strong>
+        <span>Especialistas</span>
+      </div>
+      <div class="number-item">
+        <strong class="counter" data-target="12">0</strong>
+        <span>Anos de Inovação</span>
+      </div>
+      <div class="number-item">
+        <strong class="counter" data-target="98">0</strong>
+        <span>% Satisfação</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPA -->
+<section class="section" id="equipa">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Equipa Médica</div>
+      <h2>Os melhores ao <span class="gradient-text">seu lado</span></h2>
+      <p>Profissionais altamente qualificados com formação em instituições de referência internacional.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&q=80" alt="Dr. Carlos Machava">
+          <div class="team-overlay">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Dr. Carlos Machava</h4>
+          <span>Cardiologista Chefe</span>
+          <p>15 anos de experiência. Formado na Universidade de Lisboa.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&q=80" alt="Dra. Ana Mondlane">
+          <div class="team-overlay">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Dra. Ana Mondlane</h4>
+          <span>Neurologista</span>
+          <p>Especialista em neurologia clínica, formada em Coimbra.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80" alt="Dr. José Sitoe">
+          <div class="team-overlay">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="team-info">
+          <h4>Dr. José Sitoe</h4>
+          <span>Oncologista</span>
+          <p>Referência nacional em oncologia clínica e imunoterapia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTEMUNHOS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Testemunhos</div>
+      <h2>O que dizem os <span class="gradient-text">nossos pacientes</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"A NovaMed mudou completamente a minha visão sobre cuidados de saúde. Atendimento excepcional, tecnologia incrível e médicos que realmente se importam."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SM</div>
+          <div>
+            <strong>Sofia Muianga</strong>
+            <span>Maputo</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card featured-test">
+        <div class="stars">★★★★★</div>
+        <p>"Diagnóstico rápido, preciso e resultados online em poucas horas. Nunca pensei que em Moçambique poderia ter acesso a este nível de cuidados médicos."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JP</div>
+          <div>
+            <strong>João Pereira</strong>
+            <span>Beira</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"A pediatria da NovaMed é simplesmente fantástica. Os meus filhos sentem-se seguros e confortáveis, e os médicos são extremamente atenciosos."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">LC</div>
+          <div>
+            <strong>Lúcia Cossa</strong>
+            <span>Matola</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAR CONSULTA -->
+<section class="section booking-section" id="marcar">
+  <div class="container">
+    <div class="booking-wrap">
+      <div class="booking-content">
+        <div class="section-tag">Agendar</div>
+        <h2>Marque a sua <span class="gradient-text">consulta</span></h2>
+        <p>Preencha o formulário e a nossa equipa entrará em contacto em menos de 2 horas para confirmar a sua consulta.</p>
+        <div class="booking-info">
+          <div class="info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Av. 24 de Julho, 1234, Maputo</span>
+          </div>
+          <div class="info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.16 6.16l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/></svg>
+            <span>+258 21 000 000</span>
+          </div>
+          <div class="info-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Aberto 24h / 7 dias</span>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form-wrap">
+        <form class="booking-form" id="contacto">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome Completo</label>
+              <input type="text" placeholder="Seu nome">
+            </div>
+            <div class="form-group">
+              <label>Telefone</label>
+              <input type="tel" placeholder="+258 ...">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="seu@email.com">
+          </div>
+          <div class="form-group">
+            <label>Especialidade</label>
+            <select>
+              <option value="">Selecione a especialidade</option>
+              <option>Cardiologia</option>
+              <option>Neurologia</option>
+              <option>Pediatria</option>
+              <option>Oncologia</option>
+              <option>Medicina Preventiva</option>
+              <option>Dermatologia</option>
+              <option>Ginecologia</option>
+              <option>Ortopedia</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensagem (opcional)</label>
+            <textarea rows="3" placeholder="Descreva brevemente o motivo da consulta..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Enviar Pedido</button>
+          <p class="form-note">Resposta garantida em menos de 2 horas em dias úteis.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">Nova<span>Med</span></a>
+        <p>Medicina inovadora ao serviço da sua saúde. Cuidamos de si com tecnologia e humanidade.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Serviços</h5>
+        <ul>
+          <li><a href="#">Cardiologia</a></li>
+          <li><a href="#">Neurologia</a></li>
+          <li><a href="#">Pediatria</a></li>
+          <li><a href="#">Oncologia</a></li>
+          <li><a href="#">Medicina Preventiva</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Clínica</h5>
+        <ul>
+          <li><a href="#">Sobre Nós</a></li>
+          <li><a href="#">Equipa</a></li>
+          <li><a href="#">Tecnologia</a></li>
+          <li><a href="#">Certificações</a></li>
+          <li><a href="#">Carreiras</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li>Av. 24 de Julho, 1234</li>
+          <li>Maputo, Moçambique</li>
+          <li>+258 21 000 000</li>
+          <li>info@novamed.co.mz</li>
+          <li>24h · 7 dias</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 NovaMed. Todos os direitos reservados.</span>
+      <div class="footer-links">
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
